@@ -99,6 +99,7 @@ brew update --force
 
 brew bundle --file=- <<EOF
 # Unix
+brew "curl"
 brew "git"
 brew "openssl"
 brew "rcm"

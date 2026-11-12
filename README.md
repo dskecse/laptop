@@ -37,6 +37,7 @@ macOS tools:
 
 Unix tools:
 
+* [curl](https://curl.se) for transferring data with URLs (Homebrew formula to get the latest version)
 * [Git](https://git-scm.com) for version control
 * [Tig](https://jonas.github.io/tig/) for easier browsing of changes in a Git repo and cherry-picking commits
 * [OpenSSL](https://www.openssl.org) for Transport Layer Security (TLS)
