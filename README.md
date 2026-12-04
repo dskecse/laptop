@@ -78,7 +78,7 @@ Editors:
 
 Databases:
 
-* [Postgres 18](https://www.postgresql.org) for storing relational data
+* [Postgres 19](https://www.postgresql.org) for storing relational data
 * [Redis 8](https://redis.io) for storing key-value data
 
 Database clients:

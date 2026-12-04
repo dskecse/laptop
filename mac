@@ -134,7 +134,7 @@ brew "node"
 brew "yarn"
 
 # Databases
-brew "postgresql@18", restart_service: :changed
+brew "postgresql@19", restart_service: :changed
 brew "redis", restart_service: :changed
 EOF
 
@@ -142,12 +142,12 @@ if ! command -v psql >/dev/null ; then
   fancy_echo "psql command does not exist, making it available in this session ...\n"
 
   echo "To persist the changes, add these commands to your .zshrc:"
-  echo "  export PATH=\"\$HOMEBREW_PREFIX/opt/postgresql@18/bin:\$PATH\""
+  echo "  export PATH=\"\$HOMEBREW_PREFIX/opt/postgresql@19/bin:\$PATH\""
   echo "  export PATH=\"\$HOMEBREW_PREFIX/bin:\$PATH\""
 
-  export PATH="$HOMEBREW_PREFIX/opt/postgresql@18/bin:$PATH" # Adds psql, initdb, createdb, etc. to PATH
-  export PATH="$HOMEBREW_PREFIX/bin:$PATH" # Adds psql-18, initdb-18, createdb-18, etc. to PATH
-  # FYI: /opt/homebrew/bin/psql-18 (symlink) -> /opt/homebrew/Cellar/postgresql@18/18.1_1/bin/psql
+  export PATH="$HOMEBREW_PREFIX/opt/postgresql@19/bin:$PATH" # Adds psql, initdb, createdb, etc. to PATH
+  export PATH="$HOMEBREW_PREFIX/bin:$PATH" # Adds psql-19, initdb-19, createdb-19, etc. to PATH
+  # FYI: /opt/homebrew/bin/psql-19 (symlink) -> /opt/homebrew/Cellar/postgresql@19/19.0/bin/psql
 fi
 
 # https://stackoverflow.com/questions/17633422/psql-fatal-database-user-does-not-exist/17936043#17936043
