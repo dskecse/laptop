@@ -73,8 +73,10 @@ fi
 # basic tools like GCC and Git on your machine, but nowadays
 # there is a slim solution by just installing the command line tools
 #
-# FYI: macOS 26 arm64 runner image already contains XCode Command Line Tools installed
-# See https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md#tools
+# FYI: xcode 27 arm64 runner image already contains XCode Command Line Tools installed
+# See:
+# - https://github.com/actions/runner-images/blob/main/images/macos/xcode-27-arm64-Readme.md#tools
+# - https://github.blog/changelog/2026-07-16-xcode-27-runner-image-now-in-public-preview/#a-new-support-model-for-macos-images
 #
 # FYI: Xcode Command Line Tools must have been installed w/ Homebrew
 # See https://github.com/Homebrew/install/blob/f92e9a64f11580293bc0f1b87858f6aa3b9f8f23/install.sh#L850
@@ -111,7 +113,7 @@ brew "tmux"
 brew "vim"
 brew "neovim"
 brew "watch" # to execute a program periodically and show the output, can be ignored
-# Starting with macOS Catalina, zsh is the default login shell and interactive shell
+# Starting with macOS Catalina 10.15, zsh is the default login shell and interactive shell
 # See https://support.apple.com/en-us/102360
 brew "zsh"
 
@@ -245,8 +247,8 @@ if [ ! -d "$HOME/.rubies" ]; then
   #   --with-mysql-dir="$HOMEBREW_PREFIX/opt/mysql" --with-openssl-dir="$HOMEBREW_PREFIX/opt/openssl"
 fi
 
-# FYI: macOS 26 arm64 runner image already contains `go` formula installed
-# See https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md#go
+# FYI: xcode 27 arm64 runner image already contains `go` formula installed
+# See https://github.com/actions/runner-images/blob/main/images/macos/xcode-27-arm64-Readme.md#go
 if ! brew list -1 | grep ^go$ ; then
   fancy_echo "Installing Go ..."
   brew install go
@@ -325,7 +327,6 @@ brew "helm"
 
 # OrbStack: https://orbstack.dev/download
 # Fast, light, powerful way to run containers
-# Supports macOS 13.0+
 cask "orbstack"
 
 # Get up and running with LLMs locally
