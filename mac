@@ -339,7 +339,7 @@ brew "anomalyco/tap/opencode-v2"
 cask "grok-build-app"
 cask "claude-code"
 
-cask "tunnelbear"
+cask "mullvad-vpn"
 cask "cyberduck" # upload media to S3 buckets
 
 # Get set for native app development

@@ -158,7 +158,7 @@ OpenPGP encryption & signing tools:
 
 VPNs:
 
-* [TunnelBear VPN](https://www.tunnelbear.com)
+* [Mullvad VPN](https://mullvad.net)
 
 Misc:
 
