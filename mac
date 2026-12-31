@@ -293,6 +293,7 @@ cask "gcloud-cli"
 
 brew "ghc"
 brew "cabal-install"
+brew "pandoc"
 
 brew "openjdk"
 brew "leiningen"

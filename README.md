@@ -57,6 +57,7 @@ Unix tools:
 * [cloc](https://github.com/AlDanial/cloc/) for counting lines of code
 * [samply](https://github.com/mstange/samply) a command-line CPU profiler with Firefox Profiler compatible reports
 * [rtk](https://www.rtk-ai.app/) a token-saving CLI proxy
+* [pandoc](https://github.com/jgm/pandoc) a universal markup format converter
 <!-- * [Qlty CLI](https://qlty.sh) (ex-CodeClimate) for automating code quality checks, linting and auto-formatting code -->
 
 Terminal:
